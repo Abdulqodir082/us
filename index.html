@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
 <meta name="theme-color" content="#ece2d4">
 <meta name="robots" content="noindex, nofollow">
-<title>for you ♡</title>
+<title>for you &#9825;</title>
 </head>
 <body>
 <style>
@@ -80,7 +80,10 @@
 
   /* playlist */
   .tracks{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;max-width:720px;width:100%;margin-top:34px}
-  .track{display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit;background:var(--card);border:1px solid #f4dbe3;border-radius:16px;padding:14px;box-shadow:0 14px 34px rgba(150,80,110,.10);transition:transform .14s ease, box-shadow .14s ease}
+  .track{display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit;background:var(--card);border:1px solid #f4dbe3;border-radius:16px;padding:14px;box-shadow:0 14px 34px rgba(150,80,110,.10);transition:transform .14s ease, box-shadow .14s ease;cursor:pointer}
+  .track:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+  .spot{display:inline-block;margin-top:6px;font-family:var(--sans);font-size:11px;letter-spacing:.04em;color:var(--rose);text-decoration:none}
+  .spot:hover{text-decoration:underline}
   .track:hover{transform:translateY(-3px);box-shadow:0 20px 40px rgba(150,80,110,.18)}
   .cover{width:58px;height:58px;border-radius:11px;flex:0 0 auto;background:#f4dbe4;box-shadow:inset 0 0 0 1px rgba(0,0,0,.06)}
   .track .meta{min-width:0;flex:1}
@@ -111,51 +114,51 @@
   <div class="heart beat" id="heart"></div>
   <div class="dots"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
   <div class="pad" id="pad"></div>
-  <div class="hint">enter our code ♡</div>
+  <div class="hint">enter our code &#9825;</div>
 </div>
 
 <main id="main">
 
   <section id="puzzle">
     <p class="eyebrow">for you</p>
-    <h2>solve the eyes i fell in love with ♡</h2>
+    <h2>solve the eyes i fell in love with &#9825;</h2>
     <p class="sub">tap two tiles to swap them. the rest of the page opens once i can see them clearly again.</p>
     <div class="board" id="board"></div>
-    <div class="solvedmsg" id="solvedmsg">there they are. ♡</div>
+    <div class="solvedmsg" id="solvedmsg">there they are. &#9825;</div>
   </section>
 
   <div class="veil locked" id="veil">
     <section id="letter-sec">
       <p class="eyebrow">three months in</p>
-      <h2>read this slowly ♡</h2>
+      <h2>read this slowly &#9825;</h2>
       <div class="letter">
         <p>My love,</p>
-        <p>Three months. Ninety days since the thirteenth of April, and honestly it feels like two things at once — like no time at all, and like you've somehow always been here. Somewhere in these weeks you stopped being someone new in my life and quietly became my favourite part of it.</p>
-        <p>I keep thinking about how these months actually felt. They felt like exhaling. Like finally landing somewhere soft after a long time of holding my breath. Some days were golden and easy — laughing at nothing, texting until my eyes hurt, missing you before you'd even left. And some days were harder, the way real things are. We got tired, we got scared, we got in our own heads. But here's the part I never want to forget:</p>
-        <p>every single time, we found our way back to each other. No matter how far a bad day pushed us, one of us always reached out first. We always chose the conversation over the silence, the "come here" over the walking away. That's the thing that made me sure about you — not that we never drift, but that we always return. You are the person I keep coming home to.</p>
-        <p>You've made three months feel like the start of something I want to keep. I'm not counting down to anything with you; I'm counting up — proud of every day we've built, greedy for all the ones still coming. Thank you for meeting me halfway every time, and then some.</p>
-        <p>Happy three months, my love. Here's to always finding our way back. ♡</p>
-        <p class="sign">Yours, and yours again — always coming back to you ♡</p>
+        <p>Three months. Ninety days since the thirteenth of April, and honestly it feels like two things at once &#8212; like no time at all, and like you've somehow always been here. Somewhere in these weeks you stopped being someone new in my life and quietly became my favourite part of it.</p>
+        <p>I keep thinking about how these months actually felt. They felt like exhaling. Like finally landing somewhere soft after a long time of holding my breath. Some days were golden and easy &#8212; laughing at nothing, texting until my eyes hurt, missing you before you'd even left. And some days were harder, the way real things are. We got tired, we got scared, we got in our own heads. But here's the part I never want to forget:</p>
+        <p>every single time, we found our way back to each other. No matter how far a bad day pushed us, one of us always reached out first. We always chose the conversation over the silence, the "come here" over the walking away. That's the thing that made me sure about you &#8212; not that we never drift, but that we always return. You are the person I keep coming home to.</p>
+        <p>You've made three months feel like the start of something I want to keep. I'm not counting down to anything with you; I'm counting up &#8212; proud of every day we've built, greedy for all the ones still coming. Thank you for meeting me halfway every time, and then some.</p>
+        <p>Happy three months, my love. Here's to always finding our way back. &#9825;</p>
+        <p class="sign">Yours, and yours again &#8212; always coming back to you &#9825;</p>
       </div>
     </section>
 
     <section id="playlist">
       <p class="eyebrow">on repeat</p>
-      <h2>our little playlist ♡</h2>
+      <h2>our little playlist &#9825;</h2>
       <p class="sub">the songs that sound like these three months. press play and think of me.</p>
       <div class="tracks" id="tracks"></div>
     </section>
 
     <section id="count">
       <p class="eyebrow">since the 13th of april</p>
-      <h2>every second with you ♡</h2>
+      <h2>every second with you &#9825;</h2>
       <div class="clock" id="clock"></div>
-      <p class="sub">three months of you — and i'd relive every single day without changing a thing.</p>
-      <button class="backbtn" id="back">↑ back to the top</button>
+      <p class="sub">three months of you &#8212; and i'd relive every single day without changing a thing.</p>
+      <button class="backbtn" id="back">&#8593; back to the top</button>
     </section>
   </div>
 
-  <div class="foot">made with love, just for you ♡</div>
+  <div class="foot">made with love, just for you &#9825;</div>
 </main>
 
 <script>
@@ -251,28 +254,33 @@
   songs.forEach(function(s){
     var clip=AUDIO[s.t]; var hasClip=clip&&clip.indexOf('data:')===0;
     var spot="https://open.spotify.com/search/"+encodeURIComponent(s.t+" "+s.a);
-    var card=document.createElement('div');card.className='track';
-    var cover=document.createElement('a');cover.className='cover';cover.href=spot;cover.target='_blank';cover.rel='noopener noreferrer';cover.setAttribute('aria-label','open on Spotify');
+    var card=document.createElement('div');card.className='track';card.setAttribute('role','button');card.tabIndex=0;
+    var cover=document.createElement('div');cover.className='cover';
     cover.style.backgroundImage='url("'+s.img+'")';cover.style.backgroundSize='cover';cover.style.backgroundPosition='center';
     var meta=document.createElement('div');meta.className='meta';
     var tt=document.createElement('div');tt.className='t';tt.textContent=s.t;
     var aa=document.createElement('div');aa.className='a';aa.textContent=s.a;
+    var sp=document.createElement('a');sp.className='spot';sp.href=spot;sp.target='_blank';sp.rel='noopener noreferrer';sp.textContent='open in Spotify \u2197';
+    sp.addEventListener('click',function(e){e.stopPropagation();});
     var bar=document.createElement('div');bar.className='bar';var fill=document.createElement('span');bar.appendChild(fill);
-    meta.appendChild(tt);meta.appendChild(aa);meta.appendChild(bar);
-    var btn=document.createElement('button');btn.className='play';btn.setAttribute('aria-label','play');btn.innerHTML=PLAY;
+    meta.appendChild(tt);meta.appendChild(aa);meta.appendChild(sp);meta.appendChild(bar);
+    var btn=document.createElement('div');btn.className='play';btn.innerHTML=PLAY;
     card.appendChild(cover);card.appendChild(meta);card.appendChild(btn);
     tracks.appendChild(card);
-    if(!hasClip){ btn.addEventListener('click',function(){window.open(spot,'_blank','noopener');}); return; }
-    var au=new Audio();au.preload='none';au.src=clip;players.push(au);
+    if(!hasClip){ card.addEventListener('click',function(){window.open(spot,'_blank','noopener');}); return; }
+    var au=document.createElement('audio');au.preload='auto';au.setAttribute('playsinline','');au.src=clip;au.style.display='none';card.appendChild(au);players.push(au);
     au.addEventListener('timeupdate',function(){if(au.duration)fill.style.width=(au.currentTime/au.duration*100)+'%';});
     au.addEventListener('ended',function(){btn.innerHTML=PLAY;card.classList.remove('playing');fill.style.width='0%';});
-    btn.addEventListener('click',function(){
+    function toggle(){
       if(au.paused){
         players.forEach(function(o){if(o!==au)o.pause();});
-        [].forEach.call(document.querySelectorAll('.track.playing'),function(t){t.classList.remove('playing');t.querySelector('.play').innerHTML=PLAY;});
-        au.play();btn.innerHTML=PAUSE;card.classList.add('playing');
+        [].forEach.call(document.querySelectorAll('.track.playing'),function(t){t.classList.remove('playing');var b=t.querySelector('.play');if(b)b.innerHTML=PLAY;});
+        var pr=au.play(); if(pr&&pr.catch)pr.catch(function(){});
+        btn.innerHTML=PAUSE;card.classList.add('playing');
       }else{au.pause();btn.innerHTML=PLAY;card.classList.remove('playing');}
-    });
+    }
+    card.addEventListener('click',toggle);
+    card.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle();}});
   });
   /* countdown */
   var clock=document.getElementById('clock');
